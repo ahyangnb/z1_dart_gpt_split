@@ -67,5 +67,9 @@ Z1_DART_GPT_STEPS=1000 dart run bin/train.dart
 dart run bin/infer.dart
 ```
 
+## 学习文档
+
+面向新手的分章教学文档见 [`docs/README.md`](docs/README.md)。
+
 # 训练后内容截图
 ![img.png](img.png)
