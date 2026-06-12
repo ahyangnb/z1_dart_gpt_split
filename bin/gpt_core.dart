@@ -23,9 +23,9 @@ final stateDict = <String, List<List<Value>>>{};
 // 标量自动求导节点：保存数值、梯度和局部导数。
 class Value {
   Value(num data, [List<Value>? children, List<double>? localGrads])
-      : data = data.toDouble(),
-        _children = children ?? const <Value>[],
-        _localGrads = localGrads ?? const <double>[];
+    : data = data.toDouble(),
+      _children = children ?? const <Value>[],
+      _localGrads = localGrads ?? const <double>[];
 
   double data;
   double grad = 0.0;
@@ -428,7 +428,7 @@ void loadCheckpoint(String path) {
   final file = File(path);
   if (!file.existsSync()) {
     throw StateError(
-      'Missing checkpoint $path. Run split_runtime/train.dart first.',
+      'Missing checkpoint $path. Run dart run bin/train.dart first.',
     );
   }
 
@@ -437,9 +437,7 @@ void loadCheckpoint(String path) {
     throw StateError('Invalid checkpoint format: top-level JSON is not a map.');
   }
   if (decoded['version'] != checkpointVersion) {
-    throw StateError(
-      'Unsupported checkpoint version: ${decoded['version']}',
-    );
+    throw StateError('Unsupported checkpoint version: ${decoded['version']}');
   }
 
   final config = decoded['config'];

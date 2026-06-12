@@ -4,8 +4,7 @@ import 'gpt_core.dart';
 
 void main() {
   final inputPath = Platform.environment['Z1_DART_GPT_INPUT'] ?? 'input.txt';
-  final modelPath =
-      Platform.environment['Z1_DART_GPT_MODEL'] ?? 'split_runtime/model.json';
+  final modelPath = Platform.environment['Z1_DART_GPT_MODEL'] ?? 'model.json';
   final numSteps = intFromEnvironment('Z1_DART_GPT_STEPS', 1000);
 
   final docs = loadDocs(inputPath);

@@ -66,3 +66,6 @@ Z1_DART_GPT_STEPS=1000 dart run bin/train.dart
 ```bash
 dart run bin/infer.dart
 ```
+
+# 训练后内容截图
+![img.png](img.png)

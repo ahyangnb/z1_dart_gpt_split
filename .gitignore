@@ -1,2 +1,4 @@
-model.json
-*.checkpoint.json
+#model.json
+#*.checkpoint.json
+
+.dart_tool/
