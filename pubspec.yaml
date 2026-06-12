@@ -1,0 +1,6 @@
+name: z1_dart_gpt_split
+description: 非常简单方便学习的gpt引擎，学习和推理过程分开。
+version: 0.1.0
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
